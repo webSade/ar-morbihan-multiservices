@@ -1,0 +1,6 @@
+{
+  "name": "Ar Mor Bihan Multiservices",
+  "description": "Plomberie d'urgence, petits travaux, entretien de jardin, nettoyage et conciergerie autour du Golfe du Morbihan (Vannes, Auray). Intervention rapide 7j/7, crédit d'impôt 50 %.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
